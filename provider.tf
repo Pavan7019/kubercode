@@ -1,3 +1,6 @@
+provider "aws" {
+  region = "ap-south-1"
+}
 terraform {
   required_version = ">= 1.5.0"
   required_providers {
@@ -354,4 +357,5 @@ output "jenkins_url" {
 
 output "cluster_name" {
   value = aws_eks_cluster.eks_cluster.name
+
 }
